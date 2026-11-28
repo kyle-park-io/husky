@@ -1,1 +1,5 @@
 # husky
+
+## License
+
+[MIT](LICENSE)
